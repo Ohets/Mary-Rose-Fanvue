@@ -12,18 +12,16 @@ A responsive, English-language landing page for the fictional AI creator Mary Ro
 
 The public site will normally be available at:
 
-https://ohets.github.io/Mary-Rose-Fanvue/
+https://ohets.github.io/Mary-Rose/
 
 ## Destination
 
-The page contains a clearly labelled, user-initiated link to:
-
-https://fanvue.com/mary-rose-653/fv-2
+The page contains a clearly labelled, user-initiated link to Mary Rose’s external creator profile.
 
 It does not use automatic redirects or conceal the destination.
 
 ## Notes
 
 - Mary Rose is presented as a fictional AI-generated character.
-- The landing page is independent and is not affiliated with Fanvue.
+- The landing page is independent and is not affiliated with the external creator platform.
 - Keep the page, preview images and linked social posts compliant with the relevant platform rules.
