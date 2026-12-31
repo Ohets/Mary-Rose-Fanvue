@@ -1,4 +1,4 @@
-# Mary Rose — Virtual AI Model
+Mary Rose
 
 A responsive, English-language landing page for the fictional AI creator Mary Rose.
 
